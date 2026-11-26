@@ -1,6 +1,6 @@
-[![Google AI Mode](https://github.com/oxylabs/google-ai-mode-scraper/blob/main/3-Google-AI-mode-scraper.png)](https://oxylabs.io/products/scraper-api/serp/google-ai-mode?utm_source=877&utm_medium=affiliate&utm_campaign=llm_scrapers&groupid=877&utm_content=google-ai-mode-scraper-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Google AI Mode](https://github.com/oxylabs/google-ai-mode-scraper/blob/main/3-Google-AI-mode-scraper.png)](https://oxylabs.io/products/scraper-api/serp/google-ai-mode?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&utm_campaign=banner&groupid=877)
 
-<a href="https://oxylabs.io"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
+<a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
 <a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/YOUR-INVITE"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
@@ -9,7 +9,7 @@
 
 # Google AI Mode Scraper
 
-[Google AI Mode scraper](https://oxylabs.io/products/scraper-api/serp/google-ai-mode) lets you send prompts and reliably extract AI responses at scale without restrictions. Built on [Web API](https://oxylabs.io/products/web-api/scrape) and its `/search` and `/scrape` endpoints, it delivers parsed data in JSON format while handling proxies, headless browsers, and automated request systems for you. One request to the dedicated Google AI Mode scraper returns the full response text, referenced links and citations with source URLs. You can use scraped Google AI Mode data to power SEO and GEO projects, build training datasets, or support other data tasks.
+[Google AI Mode scraper](https://oxylabs.io/products/scraper-api/serp/google-ai-mode?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877) lets you send prompts and reliably extract AI responses at scale without restrictions. Built on [Web API](https://oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877) and its `/search` and `/scrape` endpoints, it delivers parsed data in JSON format while handling proxies, headless browsers, and automated request systems for you. One request to the dedicated Google AI Mode scraper returns the full response text, referenced links and citations with source URLs. You can use scraped Google AI Mode data to power SEO and GEO projects, build training datasets, or support other data tasks.
 
 ## How it works
 
@@ -263,7 +263,7 @@ Scraping Google AI Mode unlocks powerful applications across SEO and GEO analysi
 
 ## Pricing
 
-Google AI Mode is billed per successfully delivered result, and the price per 1,000 results drops as your plan grows. One subscription gives you access to every Web API scraper, not only this one. Prices below are as of November 2026, from the [Oxylabs pricing page](https://oxylabs.io/products/web-api/scrape/pricing).
+Google AI Mode is billed per successfully delivered result, and the price per 1,000 results drops as your plan grows. One subscription gives you access to every Web API scraper, not only this one. Prices below are as of November 2026, from the [Oxylabs pricing page](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877).
 
 | Plan | Monthly price | Google AI Mode price per 1K results | Results at that price |
 | --- | --- | --- | --- |
