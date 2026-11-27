@@ -1,7 +1,7 @@
 [![Google AI Mode](https://github.com/oxylabs/google-ai-mode-scraper/blob/main/3-Google-AI-mode-scraper.png)](https://oxylabs.io/products/scraper-api/serp/google-ai-mode?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&utm_campaign=banner&groupid=877)
 
 <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/🚀_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-<a href="https://developers.oxylabs.io"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+<a href="https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/📚_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
 <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/📊_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
 <a href="https://discord.gg/YOUR-INVITE"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -79,7 +79,7 @@ with open('response.json', 'w') as file:
 | `storage` | Delivers the result to a bucket instead of the response: `{"type": string, "url": string}`. `type` is `s3`, `s3_gzip`, `s3_compatible`, `gcs` or `tos`. Async only. | object |
 
 /* marks the mandatory parameters.
-Check out [documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/search-engine-scrapers#post-v1-scrape-google-aimode) to learn more.
+Check out [documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/search-engine-scrapers?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877#post-v1-scrape-google-aimode) to learn more.
 
 ### Output samples
 
@@ -150,7 +150,7 @@ Below is a trimmed JSON output sample. See the full JSON output [here](https://g
 }
 ```
 
-Alternatively, you can extract the data in Markdown format by setting `output` to `["markdown"]`, to streamline integration with AI tools. Find [more details here](https://developers.oxylabs.io/products/web-api/scrape).
+Alternatively, you can extract the data in Markdown format by setting `output` to `["markdown"]`, to streamline integration with AI tools. Find [more details here](https://developers.oxylabs.io/products/web-api/scrape?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877).
 
 #### HTML example
 
@@ -221,7 +221,7 @@ response = requests.post(
 print(response.json())
 ```
 
-See the [Delivery Modes documentation](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes) for polling, callbacks and storage details.
+See the [Delivery Modes documentation](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877) for polling, callbacks and storage details.
 
 ## Use with AI agents
 
@@ -231,7 +231,7 @@ Web API works with AI agents as well as scripts, so an agent can pull Google AI 
 npx skills add oxylabs/web-api-skills
 ```
 
-The [MCP server](https://developers.oxylabs.io/ai-workflows/mcp) adds typed tools on top, and the two work together. If your own code makes the calls, keep the API key in an environment variable such as `OXYLABS_WEB_API_KEY`, never in source or logs.
+The [MCP server](https://developers.oxylabs.io/ai-workflows/mcp?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877) adds typed tools on top, and the two work together. If your own code makes the calls, keep the API key in an environment variable such as `OXYLABS_WEB_API_KEY`, never in source or logs.
 
 For Google AI Mode data, these settings help agents most:
 
@@ -239,7 +239,7 @@ For Google AI Mode data, these settings help agents most:
 - **Location:** set `location` to the country you want the answer from, e.g. `US`.
 - **Discovery:** call `GET /v1/scrapers` and `OPTIONS` on an endpoint to read the current endpoints and parameters instead of hardcoding them.
 
-Web API also connects with agent and automation tools such as Cursor, LangChain, n8n and CrewAI. See the [for agents guide](https://developers.oxylabs.io/products/web-api/for-agents) for a full working client.
+Web API also connects with agent and automation tools such as Cursor, LangChain, n8n and CrewAI. See the [for agents guide](https://developers.oxylabs.io/products/web-api/for-agents?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877) for a full working client.
 
 ## Use cases
 
@@ -293,15 +293,15 @@ Yes. Set `output` to `["markdown"]` to get the response as Markdown, which suits
 
 ### Which countries can I send prompts from?
 
-Set the `location` parameter to a two-letter country code, such as `US` or `DE`, to send the prompt from that country. See the [AI Mode docs](https://developers.oxylabs.io/products/web-scraper-api/targets/search-engines/google/ai-mode) for Oxylabs’ current regional notes.
+Set the `location` parameter to a two-letter country code, such as `US` or `DE`, to send the prompt from that country. See the [AI Mode docs](https://developers.oxylabs.io/products/web-scraper-api/targets/search-engines/google/ai-mode?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877) for Oxylabs’ current regional notes.
 
 ## Learn more
 
-For detailed information on API features, integrations, and more examples, see the [Web API documentation](https://developers.oxylabs.io/products/web-api).
+For detailed information on API features, integrations, and more examples, see the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877).
 
-- [Search Engine Scrapers reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/search-engine-scrapers): all Google endpoints and parameters.
-- [Delivery Modes](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes): realtime, async and batch.
-- [Endpoint Discovery](https://developers.oxylabs.io/products/web-api/scrape/endpoint-discovery): the current list of scrapers and parameters.
+- [Search Engine Scrapers reference](https://developers.oxylabs.io/api-reference/dedicated-scrapers/search-engine-scrapers?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877): all Google endpoints and parameters.
+- [Delivery Modes](https://developers.oxylabs.io/products/web-api/scrape/delivery-modes?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877): realtime, async and batch.
+- [Endpoint Discovery](https://developers.oxylabs.io/products/web-api/scrape/endpoint-discovery?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877): the current list of scrapers and parameters.
 - [Amazon Scraper](https://github.com/oxylabs/amazon-scraper): scrape Amazon data with the same API.
 
 ## Contact us
