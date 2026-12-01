@@ -16,7 +16,7 @@
 Scrape Google AI Mode responses by sending a POST request with your prompt to the Web API `/v1/scrape/google/aimode` endpoint. You authenticate with an API key, so there are no proxies, browsers or parsers to set up. See the Python example below, or explore more language samples [here](https://github.com/oxylabs/google-ai-mode-scraper/tree/main/Code%20examples).
 
 > [!TIP]
-> Get **$5 welcome credit** to try Web API for free by registering on the [dashboard](https://dashboard.oxylabs.io/).
+> To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
 
 Here is what a request involves:
 
@@ -267,7 +267,6 @@ Google AI Mode is billed per successfully delivered result, and the price per 1,
 
 | Plan | Monthly price | Google AI Mode price per 1K results | Results at that price |
 | --- | --- | --- | --- |
-| Free | $5 welcome credits | $1.50 | Up to 3.3K |
 | Starter | $15 | $1.50 | Up to 10K |
 | Basic | $100 | $1.50 | Up to 66K |
 | Flexible | $500 | $1.00 | Up to 500K |
