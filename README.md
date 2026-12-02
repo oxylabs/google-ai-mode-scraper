@@ -305,5 +305,5 @@ For detailed information on API features, integrations, and more examples, see t
 
 ## Contact us
 
-If you have questions or need support, reach out to us at <support@oxylabs.io>, or through live chat, accessible via the [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch our tutorials on [YouTube](https://www.youtube.com/@oxylabs). For enterprise-related inquiries, contact your dedicated account manager.
+If you have questions or need support, reach out to us at <support@oxylabs.io>, or through live chat, accessible via the [Oxylabs Dashboard](https://dashboard.oxylabs.io/en/?utm_source=github&utm_medium=referral&utm_content=google-ai-mode-scraper&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch our tutorials on [YouTube](https://www.youtube.com/@oxylabs). For enterprise-related inquiries, contact your dedicated account manager.
 
